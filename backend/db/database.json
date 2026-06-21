@@ -44,6 +44,20 @@
       "email": "nikitha@gmail.com",
       "password": "nikitha@123",
       "role": "student"
+    },
+    {
+      "id": "183809b5-9b61-4888-b4f4-be1931ea3856",
+      "name": "Charmi",
+      "email": "charmi@gmail.com",
+      "password": "charmi@123",
+      "role": "student"
+    },
+    {
+      "id": "d041f9a7-17a5-4752-a918-a7ca6078cffa",
+      "name": "Lasya",
+      "email": "lasya@gmail.com",
+      "password": "lasya@123",
+      "role": "student"
     }
   ],
   "menuItems": [
@@ -236,7 +250,7 @@
       ],
       "totalAmount": 120,
       "pickupTime": "21:41",
-      "status": "pending",
+      "status": "preparing_completed",
       "shortToken": "GW8AUG",
       "createdAt": "2026-04-04T16:08:37.129Z"
     },
@@ -256,6 +270,52 @@
       "status": "handover_completed",
       "shortToken": "BZMZ90",
       "createdAt": "2026-04-06T04:36:37.504Z"
+    },
+    {
+      "id": "590a37d3-d37c-4490-a27c-5b890c9f82db",
+      "studentId": "23e02c3f-a365-4f10-a862-d1d748b6c5eb",
+      "items": [
+        {
+          "menuItemId": "item-2",
+          "quantity": 4,
+          "price": 60,
+          "name": "Veg Burger"
+        }
+      ],
+      "totalAmount": 240,
+      "pickupTime": "23:09",
+      "status": "handover_completed",
+      "shortToken": "AAKQXC",
+      "createdAt": "2026-04-07T17:37:32.425Z"
+    },
+    {
+      "id": "627bc88c-2857-4707-ad0a-9dc350ee5091",
+      "studentId": "d041f9a7-17a5-4752-a918-a7ca6078cffa",
+      "items": [
+        {
+          "menuItemId": "item-1",
+          "quantity": 1,
+          "price": 120,
+          "name": "Margherita Pizza"
+        },
+        {
+          "menuItemId": "item-2",
+          "quantity": 1,
+          "price": 60,
+          "name": "Veg Burger"
+        },
+        {
+          "menuItemId": "item-3",
+          "quantity": 1,
+          "price": 80,
+          "name": "Cold Coffee"
+        }
+      ],
+      "totalAmount": 260,
+      "pickupTime": "00:19",
+      "status": "pending",
+      "shortToken": "AIE3JF",
+      "createdAt": "2026-04-07T18:44:18.330Z"
     }
   ],
   "menu": [

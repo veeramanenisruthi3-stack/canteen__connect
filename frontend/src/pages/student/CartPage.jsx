@@ -28,7 +28,7 @@ const CartPage = () => {
           pickupTime
         };
 
-        const res = await fetch('http://localhost:5000/api/orders', {
+        const res = await fetch('https://aiac3.onrender.com/api/orders', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(orderData)

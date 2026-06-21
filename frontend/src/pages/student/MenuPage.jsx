@@ -17,7 +17,7 @@ const MenuPage = () => {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/menu')
+    fetch('https://aiac3.onrender.com/api/menu')
       .then(res => res.json())
       .then(data => setMenuItems(data.filter(item => item.available)));
   }, []);
@@ -40,7 +40,7 @@ const MenuPage = () => {
           pickupTime
         };
 
-        const res = await fetch('http://localhost:5000/api/orders', {
+        const res = await fetch('https://aiac3.onrender.com/api/orders', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(orderData)

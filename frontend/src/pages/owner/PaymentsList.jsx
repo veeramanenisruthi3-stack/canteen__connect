@@ -5,7 +5,7 @@ const PaymentsList = () => {
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/orders')
+    fetch('https://aiac3.onrender.com/api/orders')
       .then(res => res.json())
       .then(data => {
         setOrders(data.sort((a,b) => new Date(b.createdAt) - new Date(a.createdAt)));

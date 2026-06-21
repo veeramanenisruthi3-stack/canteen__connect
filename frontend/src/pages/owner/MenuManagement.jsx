@@ -7,7 +7,7 @@ const MenuManagement = () => {
   const [newItem, setNewItem] = useState({ name: '', price: '', description: '', imageUrl: '' });
 
   const fetchMenu = () => {
-    fetch('http://localhost:5000/api/menu')
+    fetch('https://aiac3.onrender.com/api/menu')
       .then(res => res.json())
       .then(data => setMenuItems(data));
   };
@@ -18,7 +18,7 @@ const MenuManagement = () => {
 
   const handleAddItem = async (e) => {
     e.preventDefault();
-    await fetch('http://localhost:5000/api/menu', {
+    await fetch('https://aiac3.onrender.com/api/menu', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(newItem)
@@ -28,12 +28,12 @@ const MenuManagement = () => {
   };
 
   const handleDelete = async (id) => {
-    await fetch(`http://localhost:5000/api/menu/${id}`, { method: 'DELETE' });
+    await fetch(`https://aiac3.onrender.com/api/menu/${id}`, { method: 'DELETE' });
     fetchMenu();
   };
 
   const toggleAvailability = async (item) => {
-    await fetch(`http://localhost:5000/api/menu/${item.id}`, {
+    await fetch(`https://aiac3.onrender.com/api/menu/${item.id}`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ available: !item.available })

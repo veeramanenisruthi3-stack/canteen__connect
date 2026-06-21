@@ -14,7 +14,7 @@ const VerifyHandover = () => {
     setOrder(null);
 
     try {
-      const res = await fetch('http://localhost:5000/api/orders/verify', {
+      const res = await fetch('https://aiac3.onrender.com/api/orders/verify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ shortToken: token.toUpperCase() })
@@ -35,7 +35,7 @@ const VerifyHandover = () => {
     if (!order) return;
     
     try {
-      await fetch(`http://localhost:5000/api/orders/${order.id}/status`, {
+      await fetch(`https://aiac3.onrender.com/api/orders/${order.id}/status`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ status: 'handover_completed' })

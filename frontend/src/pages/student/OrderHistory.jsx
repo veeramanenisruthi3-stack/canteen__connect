@@ -7,7 +7,7 @@ const OrderHistory = () => {
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/orders/student/${user.id}`)
+    fetch(`https://aiac3.onrender.com/api/orders/student/${user.id}`)
       .then(res => res.json())
       .then(data => {
         // Sort newest first

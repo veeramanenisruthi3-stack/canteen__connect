@@ -8,7 +8,7 @@ const OrderBoard = () => {
   const [todaysEarnings, setTodaysEarnings] = useState(0);
 
   const fetchOrders = () => {
-    fetch('http://localhost:5000/api/orders')
+    fetch('https://aiac3.onrender.com/api/orders')
       .then(res => res.json())
       .then(data => {
         const today = new Date().toISOString().split('T')[0];
@@ -37,7 +37,7 @@ const OrderBoard = () => {
   }, []);
 
   const markPrepared = async (id) => {
-    await fetch(`http://localhost:5000/api/orders/${id}/status`, {
+    await fetch(`https://aiac3.onrender.com/api/orders/${id}/status`, {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ status: 'preparing_completed' })
@@ -48,7 +48,7 @@ const OrderBoard = () => {
   const handleVerify = async (order) => {
     const enteredToken = tokens[order.id];
     if (enteredToken && enteredToken.toUpperCase() === order.shortToken) {
-      await fetch(`http://localhost:5000/api/orders/${order.id}/status`, {
+      await fetch(`https://aiac3.onrender.com/api/orders/${order.id}/status`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ status: 'handover_completed' })

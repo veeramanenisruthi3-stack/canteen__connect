@@ -16,7 +16,7 @@ app.use(express.json());
 // Initialize Local JSON Database
 initDb();
 
-// ✅ ADD THIS (home route)
+// ✅ ADD THIS (home route) 
 app.get('/', (req, res) => {
     res.send('Backend is running successfully 🚀');
 });
